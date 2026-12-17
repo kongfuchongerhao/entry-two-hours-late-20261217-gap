@@ -57,6 +57,7 @@ def main() -> None:
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(MESSAGE, encoding="utf-8")
     print(MESSAGE)
+    print(f"({len(MESSAGE.split())} words, written to {target})")
 
 
 if __name__ == "__main__":
